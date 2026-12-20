@@ -11,6 +11,7 @@ const HackerBuddyButton2 = () => {
         className=" dataToolTip81 dataToolTipStyles font-LibreBaskerville  
                                     hidden sm:block "
         data-tool-tip="Check out - About Us Page  "
+        aria-label="About Fast Cat Web Tech"
       >
         <span className=" ">
           <LightningBolt />
