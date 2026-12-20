@@ -1,7 +1,7 @@
 import { useState, useEffect } from "react";
 import { Link } from "react-router-dom";
 import "./HomePage.css";
-import Catwoman from "../../Components/HackerBuddyFolder/HackerBuddy2.jsx";
+import HackerBuddy2 from "../../Components/HackerBuddyFolder/HackerBuddy2.jsx";
 import MeArizona from "../../Images/MeArizona600x600.webp";
 import TurquoiseCross from "../../Images/TurquoiseCross-600x600.webp";
 import BruceNerd from "../../Images/BruceNerd-600x600-2.webp";
@@ -202,7 +202,7 @@ const BrainBuddys = () => {
                           className={isAvailable ? "green-dot" : "amber-dot"}
                           aria-hidden="true"
                         ></span>
-                        <span className="sr-only">Status: </span>
+                        <span className="sr-only">Status: </span>
                         {statusText}
                       </div>
 
@@ -228,12 +228,12 @@ const BrainBuddys = () => {
             <ContactMe />
           </div>
 
-          <a href="https://mybabb.com"
+          <div
             className="left-50 -translate-x-50 absolute bottom-[3.5rem] z-20 h-[100px] w-[100px] rounded-lg focus-visible:outline focus-visible:outline-2 focus-visible:outline-amber-400"
             aria-label="Brain Buddy's Home Page"
           >
-            <Catwoman />
-          </a>
+            <HackerBuddy2 />
+          </div>
         </main>
 
         {/* RIGHT SIDEBAR */}
