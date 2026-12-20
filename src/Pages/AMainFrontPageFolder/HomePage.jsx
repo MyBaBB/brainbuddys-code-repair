@@ -230,7 +230,7 @@ const BrainBuddys = () => {
 
           <div
             className="left-50 -translate-x-50 absolute bottom-[3.5rem] z-20 h-[100px] w-[100px] rounded-lg focus-visible:outline focus-visible:outline-2 focus-visible:outline-amber-400"
-            aria-label="Brain Buddy's Home Page"
+            
           >
             <HackerBuddy2 />
           </div>
