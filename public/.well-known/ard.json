@@ -1,14 +1,27 @@
 {
-  "version": "1.0",
-  "name": "BrainBuddys",
-  "description": "BrainBuddys provides custom web development, technical support, website hosting and management, SEO optimization, and AI-assisted digital services.",
-  "url": "https://brainbuddys.com/",
   "entries": [
     {
+      "identifier": "urn:air:brainbuddys.com:resources:website",
+      "displayName": "BrainBuddys Website",
+      "type": "text/html",
       "url": "https://brainbuddys.com/",
-      "type": "website",
-      "name": "BrainBuddys",
-      "description": "Custom web development, technical support, website hosting, SEO optimization, and digital services."
+      "description": "BrainBuddys provides custom website development, React and JavaScript programming, technical SEO, accessibility improvements, website performance optimization, professional web hosting, website management, and computer technical support.",
+      "tags": [
+        "web development",
+        "React",
+        "JavaScript",
+        "technical SEO",
+        "web hosting",
+        "accessibility",
+        "technical support"
+      ],
+      "representativeQueries": [
+        "Who provides custom website development and React programming?",
+        "Where can I find professional website hosting and management?",
+        "Who can improve my website SEO, accessibility, and performance?",
+        "Who can repair or modernize an outdated website?",
+        "Where can I get computer technical support and website maintenance?"
+      ]
     }
   ]
 }
