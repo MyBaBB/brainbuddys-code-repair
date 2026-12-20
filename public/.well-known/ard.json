@@ -1,0 +1,14 @@
+{
+  "version": "1.0",
+  "name": "BrainBuddys",
+  "description": "BrainBuddys provides custom web development, technical support, website hosting and management, SEO optimization, and AI-assisted digital services.",
+  "url": "https://brainbuddys.com/",
+  "entries": [
+    {
+      "url": "https://brainbuddys.com/",
+      "type": "website",
+      "name": "BrainBuddys",
+      "description": "Custom web development, technical support, website hosting, SEO optimization, and digital services."
+    }
+  ]
+}

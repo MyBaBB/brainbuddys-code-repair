@@ -1,0 +1,41 @@
+# BrainBuddys
+
+> BrainBuddys provides custom web development, technical support, professional web hosting, website management, SEO optimization, and AI-assisted digital services.
+
+Website: https://brainbuddys.com/
+
+## About BrainBuddys
+
+BrainBuddys combines human creativity, technical expertise, and AI-assisted development to build, optimize, host, and maintain websites.
+
+We focus on fast, accessible, search-engine-friendly websites with distinctive designs and reliable performance.
+
+## Services
+
+- Custom Website Development
+- React, JavaScript, HTML, and CSS Development
+- Responsive Landing Pages
+- Technical SEO Optimization
+- Website Accessibility Improvements
+- Website Performance Optimization
+- Professional Web Hosting and Management
+- Computer Technical Support
+- AI-Assisted Website Development
+- Website Maintenance and Troubleshooting
+- Digital Media and Creative Services
+
+## Development Approach
+
+BrainBuddys combines AI-assisted tools with human judgment, custom coding, and creative design.
+
+Our goal is to create websites with personality, performance, accessibility, and long-term maintainability.
+
+## Website
+
+- [BrainBuddys Homepage](https://brainbuddys.com/)
+
+## Additional Information
+
+BrainBuddys provides web development, hosting, SEO, and technical support services.
+
+For current services and contact information, visit https://brainbuddys.com/

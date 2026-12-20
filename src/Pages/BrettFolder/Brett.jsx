@@ -1,37 +1,29 @@
-import { useEffect } from "react";
 import { Link } from "react-router-dom";
 import MeArizona from "../../Images/MeArizona600x600.webp";
 import BlankBrain from "/BrainBuddy100px.png";
 import ReactFavicons from "../../Components/ReactFavicon";
+import Seo from "../../Components/Seo";
 
 const Brett = () => {
-  // Dynamic SEO Document Metadata & Canonical Tag
-  useEffect(() => {
-    document.title = "Brett | Chief | Brain Buddy";
-
-    let canonicalLink = document.querySelector("link[rel='canonical']");
-    if (!canonicalLink) {
-      canonicalLink = document.createElement("link");
-      canonicalLink.setAttribute("rel", "canonical");
-      document.head.appendChild(canonicalLink);
-    }
-    canonicalLink.setAttribute("href", "https://brainbuddys.com/brett");
-  }, []);
-
   const skills = [
-    "React / JSX",
+    "Custom React Sites",
     "Tailwind CSS",
-    "JavaScript ES6+",
-    "Node.js",
-    "Responsive Design",
-    "REST APIs",
-    "Performance Tuning",
-    "Accessibility (a11y)",
+    "Fixing Broken Pages",
+    "Speed Tune-Ups",
+    "Mobile-Friendly Design",
+    "Clean Code Repair",
+    "Site Setup & Hosting",
+    "Ongoing Tech Support",
   ];
 
   return (
     <>
+      <Seo
+        title="Brett | Founder & Lead Developer | Brain Buddy's"
+        description="Meet Brett, the founder and lead developer behind Brain Buddy's. Building fast, custom websites and helping tired pages run like new again."
+      />
       <ReactFavicons />
+
       <div className="min-h-screen bg-slate-950 text-slate-100 flex flex-col items-center px-4 py-8 relative">
         {/* Background Glow Overlay */}
         <div className="absolute top-0 left-1/2 -translate-x-1/2 w-full max-w-4xl h-96 bg-amber-500/10 blur-[120px] pointer-events-none rounded-full"></div>
@@ -42,7 +34,9 @@ const Brett = () => {
             to="/amainfrontpage"
             className="flex items-center gap-3 px-4 py-2 rounded-xl bg-slate-900/80 border border-slate-800 hover:border-amber-400/50 transition-all text-amber-200 text-sm font-semibold shadow-lg group"
           >
-            <span className="text-lg transition-transform group-hover:-translate-x-1">←</span>
+            <span className="text-lg transition-transform group-hover:-translate-x-1">
+              ←
+            </span>
             <span>Back to Main Page</span>
           </Link>
 
@@ -79,20 +73,19 @@ const Brett = () => {
 
             {/* Profile Image with Status Indicator */}
             <div className="relative group flex-shrink-0">
-
               <a href="https://contact.mybabb.com">
-              <div className="w-48 h-48 sm:w-56 sm:h-56 rounded-2xl overflow-hidden border-2 border-amber-400/40 shadow-xl transition-transform duration-300 group-hover:scale-[1.02]">
-                <img
-                  src={MeArizona}
-                  alt="Brett - Lead Web Developer at BrainBuddy Tech Support"
-                  className="w-full h-full object-cover"
-                />
-              </div>
+                <div className="w-48 h-48 sm:w-56 sm:h-56 rounded-2xl overflow-hidden border-2 border-amber-400/40 shadow-xl transition-transform duration-300 group-hover:scale-[1.02]">
+                  <img
+                    src={MeArizona}
+                    alt="Brett - Founder and Lead Developer at Brain Buddy's Tech Support"
+                    className="w-full h-full object-cover"
+                  />
+                </div>
               </a>
               <div className="absolute -bottom-3 -right-3 bg-slate-900 border border-slate-700 rounded-full px-3 py-1 flex items-center gap-2 shadow-lg">
                 <span className="w-3 h-3 rounded-full bg-emerald-500 animate-pulse"></span>
                 <span className="text-xs font-bold text-emerald-400 uppercase tracking-wider">
-                  Available
+                  Ready
                 </span>
               </div>
             </div>
@@ -100,15 +93,16 @@ const Brett = () => {
             {/* Profile Bio */}
             <div className="flex flex-col text-center md:text-left gap-3">
               <span className="text-amber-400 font-mono text-sm tracking-widest uppercase font-semibold">
-                Lead Web Developer & Architect
+                Founder & Lead Developer
               </span>
               <h1 className="text-3xl sm:text-5xl font-extrabold text-white tracking-tight">
                 Brett
               </h1>
               <p className="text-slate-300 text-sm sm:text-base leading-relaxed mt-1">
-                Founder and Lead Developer behind BrainBuddy&apos;s Tech Support (BrainBuddys / MyBABB). 
-                Building high-performance, accessible modern web applications, custom React code repair, 
-                and robust full-stack architecture.
+                I&apos;m the human behind Brain-Buddy&apos;s /
+                MyBABB. I build custom React websites from scratch, fix messy
+                AI-generated code, and keep small-business sites fast, reliable,
+                and easy to live with.
               </p>
 
               {/* Brain Buddy Logo + Animated Pop-up Badge */}
@@ -131,7 +125,9 @@ const Brett = () => {
                   {/* Pop-up Tooltip Badge inside the link */}
                   <div className="relative animate-bounce bg-amber-400 text-slate-950 text-xs font-bold px-3 py-1.5 rounded-xl shadow-lg border border-amber-300 flex items-center gap-1 group-hover:bg-amber-300 transition-colors">
                     <span className="absolute -left-1.5 top-1/2 -translate-y-1/2 w-3 h-3 bg-amber-400 group-hover:bg-amber-300 rotate-45 rounded-xs transition-colors"></span>
-                    <span className="relative z-10 whitespace-nowrap">Get BrainBuddy&apos;s Tech Support</span>
+                    <span className="relative z-10 whitespace-nowrap">
+                      Get BrainBuddy's Tech Support
+                    </span>
                   </div>
                 </a>
               </div>
@@ -142,7 +138,7 @@ const Brett = () => {
           <section id="skills" className="flex flex-col gap-6">
             <h2 className="text-xl font-bold text-slate-200 flex items-center gap-3">
               <span className="w-2 h-6 bg-amber-400 rounded-full"></span>
-              Technical Expertise
+              What I Do
             </h2>
 
             <div className="grid grid-cols-2 sm:grid-cols-4 gap-4">
@@ -166,7 +162,7 @@ const Brett = () => {
                 Looking for our main landing page?
               </h3>
               <p className="text-slate-400 text-sm">
-                Explore all our features, services, and tech solutions over at mybabb.com.
+                See everything we build, fix, and offer over at mybabb.com.
               </p>
             </div>
 
@@ -183,9 +179,13 @@ const Brett = () => {
 
         {/* Footer */}
         <footer className="mt-16 text-center text-xs text-slate-500 border-t border-slate-800/60 pt-6 w-full max-w-4xl flex flex-col gap-2">
-          <p>© {new Date().getFullYear()} Brain Buddy&apos;s Tech Support (brainbuddys.com). All rights reserved.</p>
+          <p>
+            © {new Date().getFullYear()} Brain Buddy's Tech Support
+            (brainbuddys.com). All rights reserved.
+          </p>
           <p className="text-slate-600 text-[11px]">
-            Brain Buddy&Apos;s Tech Support is founded and operated by Lead Web Developer Brett.
+            Brain Buddy's Tech Support is founded and operated by Lead Web
+            Developer Brett.
           </p>
         </footer>
       </div>
